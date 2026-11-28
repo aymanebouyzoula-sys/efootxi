@@ -1,4 +1,9 @@
-# efootxi
+efootxi startup diagnostics
+App: 1.4.1 / 1428
+Device: PHILIPS S6310
+SDK: 33
+Patch: original
+No request records yet.# efootxi
 
 > **开发来源与修改许可**：efootxi 第一版基于 73@**7othree** 的版本开发，已取得修改许可；后续由 maxlzyver 持续修改、维护。
 
